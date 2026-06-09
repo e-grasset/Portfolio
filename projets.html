@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mes Projets | GRASSET Enzo</title>
+  <meta name="description" content="Portfolio de projets — branding, print, digital, web. Identités visuelles, édition, UI.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar" class="dark-nav">
+    <a href="index.html" class="nav-logo">Enzo<span class="dot">.</span>GRASSET</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="projets.html" class="active">Mes Projets</a></li>
+      <li><a href="presentation.html">À propos de Moi</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero-dark">
+    <div class="container">
+      <h1 style="animation:fadeUp 0.6s ease both 0.2s; color:var(--white); max-width:800px; margin-top:0.3rem;">
+        Projets
+      </h1>
+      <p style="max-width:440px; margin-top:var(--space-md); animation:fadeUp 0.6s ease both 0.35s; color:rgba(242,242,240,0.35);">
+        Développement Web, graphisme, direction artistique, montage vidéo, édition... Découvrez une sélection de mes projets réalisés dans le cadre de mes études, de mes expériences professionnelles et de mon temps libre.
+      </p>
+    </div>
+    <div class="page-hero-bg-num"></div>
+  </section>
+
+  <!-- FILTRES -->
+  <div class="filter-raw" id="filterBar">
+    <button class="filter-raw-btn active" data-filter="all">Tout</button>
+    <button class="filter-raw-btn" data-filter="branding">Branding</button>
+    <button class="filter-raw-btn" data-filter="print">Print</button>
+    <button class="filter-raw-btn" data-filter="digital">Digital</button>
+    <button class="filter-raw-btn" data-filter="web">Web</button>
+  </div>
+
+  <!-- GRILLE PROJETS -->
+  <div class="projects-full-raw" id="projectsGrid">
+
+    <!-- 1 -->
+    <article class="proj-full-item wide" data-category="web digital">
+      <a href="https://www.midnight-event.fr" target="_blank">
+        <div class="proj-full-placeholder">
+          <img src="img/site_mdnt_event.png" alt="Aperçu site web midnight-event.fr" style="width:100%; height:100%; object-fit:cover;">
+        </div>
+      </a>
+      <div class="proj-full-info">
+        <div class="proj-full-info-left">
+          <span class="label">Développement Web</span>
+          <h4>Site web vitrine - Midnight Event's</h4>
+        </div>
+      </div>
+    </article>
+
+    <!-- 2 -->
+    <article class="proj-full-item wide" data-category="branding digital">
+      <!-- <a href="#" target="_blank"> -->
+        <div class="proj-full-placeholder">
+          <img src="img/framboise_concess.png" alt="Aperçu du logo Framboise Concess" style="width:100%; height:100%; object-fit:cover;">
+        </div>
+      <!-- </a> -->
+      <div class="proj-full-info">
+        <div class="proj-full-info-left">
+          <span class="label">Branding</span>
+          <h4>Logo Framboise Concess</h4>
+        </div>
+      </div>
+    </article>
+
+    <!-- 3 -->
+    <article class="proj-full-item wide" data-category="branding digital">
+      <!-- <a href="#" target="_blank"> -->
+        <div class="proj-full-placeholder">
+          <img src="img/script-photoshop.jpg" alt="Aperçu du logo Framboise Concess" style="width:100%; height:100%; object-fit:cover;">
+        </div>
+      <!-- </a> -->
+      <div class="proj-full-info">
+        <div class="proj-full-info-left">
+          <span class="label">Branding</span>
+          <h4>Logo Framboise Concess</h4>
+        </div>
+      </div>
+    </article>
+
+    <!-- 4 -->
+    <article class="proj-full-item wide" data-category="print branding">
+      <div class="proj-full-placeholder">
+        <span>TERRES VIVES</span>
+      </div>
+      <div class="proj-full-info">
+        <div class="proj-full-info-left">
+          <span class="label">Packaging · Print</span>
+          <h4>Terres Vives — 8 références</h4>
+        </div>
+        <span class="proj-full-arr">↗</span>
+      </div>
+    </article>
+
+    <!-- 5 -->
+    <article class="proj-full-item half" data-category="digital branding">
+      <div class="proj-full-placeholder">
+        <span>STUDIO KIRA</span>
+      </div>
+      <div class="proj-full-info">
+        <div class="proj-full-info-left">
+          <span class="label">Digital · Social</span>
+          <h4>Studio Kira — Kit réseaux</h4>
+        </div>
+        <span class="proj-full-arr">↗</span>
+      </div>
+    </article>
+
+    <!-- 6 -->
+    <article class="proj-full-item half" data-category="print">
+      <div class="proj-full-placeholder">
+        <span>FESTIVAL HORIZONS</span>
+      </div>
+      <div class="proj-full-info">
+        <div class="proj-full-info-left">
+          <span class="label">Print · Affichage</span>
+          <h4>Festival Horizons</h4>
+        </div>
+        <span class="proj-full-arr">↗</span>
+      </div>
+    </article>
+
+    <!-- 7 -->
+    <article class="proj-full-item wide" data-category="web digital">
+      <div class="proj-full-placeholder">
+        <span>MÉLANGE STUDIO</span>
+      </div>
+      <div class="proj-full-info">
+        <div class="proj-full-info-left">
+          <span class="label">UI Design · Plateforme</span>
+          <h4>Mélange Studio — App web</h4>
+        </div>
+        <span class="proj-full-arr">↗</span>
+      </div>
+    </article>
+
+    <!-- 8 -->
+    <article class="proj-full-item narrow" data-category="branding print">
+      <div class="proj-full-placeholder">
+        <span>LE BON GRAIN</span>
+      </div>
+      <div class="proj-full-info">
+        <div class="proj-full-info-left">
+          <span class="label">Branding · Print</span>
+          <h4>Le Bon Grain</h4>
+        </div>
+        <span class="proj-full-arr">↗</span>
+      </div>
+    </article>
+
+    <!-- 9 -->
+    <article class="proj-full-item narrow" data-category="print">
+      <div class="proj-full-placeholder">
+        <span>BIENNALE TEXTILE</span>
+      </div>
+      <div class="proj-full-info">
+        <div class="proj-full-info-left">
+          <span class="label">Éditorial · Print</span>
+          <h4>Biennale Textile — Catalogue</h4>
+        </div>
+        <span class="proj-full-arr">↗</span>
+      </div>
+    </article>
+
+    <!-- 10 -->
+    <article class="proj-full-item half" data-category="web digital">
+      <div class="proj-full-placeholder">
+        <span>ARIA WELLNESS</span>
+      </div>
+      <div class="proj-full-info">
+        <div class="proj-full-info-left">
+          <span class="label">UI Design · App mobile</span>
+          <h4>Aria Wellness</h4>
+        </div>
+        <span class="proj-full-arr">↗</span>
+      </div>
+    </article>
+
+    <!-- 11 -->
+    <article class="proj-full-item half" data-category="digital branding">
+      <div class="proj-full-placeholder">
+        <span>NOIR ABSOLU</span>
+      </div>
+      <div class="proj-full-info">
+        <div class="proj-full-info-left">
+          <span class="label">Motion · Digital</span>
+          <h4>Noir Absolu — Animation marque</h4>
+        </div>
+        <span class="proj-full-arr">↗</span>
+      </div>
+    </article>
+
+  </div>
+
+  <!-- CTA -->
+  <div style="background:var(--red); padding:var(--space-lg) var(--space-md); display:flex; align-items:center; justify-content:space-between;" class="fade-up">
+    <h2 style="color:var(--white);">Projet suivant ?</h2>
+    <a href="contact.html" class="btn btn-primary" style="white-space:nowrap; flex-shrink:0;">Démarrer ↗</a>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <span class="footer-logo">M.STUDIO</span>
+    <ul class="footer-links">
+      <li><a href="projets.html">Projets</a></li>
+      <li><a href="presentation.html">À propos</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <span class="footer-copy">© 2025 — Tous droits réservés</span>
+  </footer>
+
+  <script>
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 60);
+    });
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.08, rootMargin: '0px 0px -50px 0px' });
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+    // Filtres
+    const btns = document.querySelectorAll('.filter-raw-btn');
+    const items = document.querySelectorAll('.proj-full-item');
+
+    btns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        btns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const f = btn.dataset.filter;
+        items.forEach(item => {
+          const cats = item.dataset.category || '';
+          if (f === 'all' || cats.includes(f)) {
+            item.style.display = '';
+            item.style.opacity = '0';
+            requestAnimationFrame(() => {
+              item.style.transition = 'opacity 0.35s ease';
+              item.style.opacity = '1';
+            });
+          } else {
+            item.style.display = 'none';
+          }
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>

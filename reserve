@@ -1,0 +1,36 @@
+<!-- STATS -->
+  <div class="stats-raw fade-up">
+    <div class="stat-raw">
+      <div class="stat-raw-num">4<span class="accent"></span></div>
+      <div class="stat-raw-label">Années d'expérience (scolaires)</div>
+    </div>
+    <div class="stat-raw">
+      <div class="stat-raw-num">80<span class="accent">+</span></div>
+      <div class="stat-raw-label">Projets livrés</div>
+    </div>
+    <div class="stat-raw">
+      <div class="stat-raw-num">40<span class="accent">+</span></div>
+      <div class="stat-raw-label">Clients</div>
+    </div>
+    <div class="stat-raw">
+      <div class="stat-raw-num">3</div>
+      <div class="stat-raw-label">Disciplines</div>
+    </div>
+  </div>
+
+
+  <!-- BIO BAND -->
+  <div class="bio-band fade-up">
+    <div class="bio-band-photo">
+      <div class="bio-photo-placeholder"><span>PHOTO<br>PORTRAIT</span></div>
+    </div>
+    <div class="bio-band-content">
+      <span class="label" style="margin-bottom:var(--space-sm); display:block;">À propos</span>
+      <h2 style="color:var(--white);">Design<br>sans<br>compromis.</h2>
+      <p>Graphiste et DA freelance basé à Paris. Je construis des systèmes visuels forts — identités, publications, interfaces. Chaque projet est traité comme un problème de communication à résoudre.</p>
+      <div style="margin-top:var(--space-lg); display:flex; gap:var(--space-sm);">
+        <a href="presentation.html" class="btn btn-outline-white btn-arrow">Me découvrir</a>
+        <a href="contact.html" class="btn btn-red">Travailler ensemble</a>
+      </div>
+    </div>
+  </div>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | GRASSET Enzo</title>
+  <meta name="description" content="Contactez Marc Aubert — graphiste & DA basé à Paris.">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar" class="dark-nav">
+    <a href="index.html" class="nav-logo">Enzo<span class="dot">.</span>GRASSET</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="projets.html">Mes Projets</a></li>
+      <li><a href="presentation.html">À propos de Moi</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="contact-page">
+
+    <div class="contact-main">
+
+      <!-- GAUCHE -->
+      <div class="contact-left" style="animation: fadeUp 0.7s ease both 0.1s;">
+        <h1>
+          Contactez<br>
+          <span class="outline">moi !</span>
+        </h1>
+        <p>
+          · Jeune étudiant en design graphique, communication visuelle digitale.
+        </p>
+
+        <p>· Actuellement à la recherche d'une alternance.</p>
+
+        <p>· Disponible dans le secteur de Troyes et de Sens.</p>
+      </div>
+
+      <!-- DROITE -->
+      <div class="contact-right" style="animation: fadeUp 0.7s ease both 0.25s;">
+
+        <!-- Coordonnées -->
+        <div class="info-block">
+          <div class="info-row">
+            <span class="info-row-label">Nom</span>
+            <span class="info-row-value">Enzo GRASSET</span>
+          </div>
+          <div class="info-row">
+            <span class="info-row-label">Email</span>
+            <span class="info-row-value">
+              <a href="mailto:enzo.grasset.2708@gmail.com">enzo.grasset.2708@gmail.com</a>
+            </span>
+          </div>
+          <div class="info-row">
+            <span class="info-row-label">Téléphone</span>
+            <span class="info-row-value">
+              <a href="tel:+33767148225">07 67 14 82 25</a>
+            </span>
+          </div>
+          <div class="info-row">
+            <span class="info-row-label">Adresse</span>
+            <span class="info-row-value" style="line-height:1.6;">
+              12 Rue d'en haut<br>
+              10160 Planty<br>
+              France
+            </span>
+          </div>
+          <div class="info-row">
+            <span class="info-row-label">Secteur</span>
+            <span class="info-row-value" style="line-height:1.6;">
+              Présentiel : Troyes & Sens<br>
+              Télétravail possible
+            </span>
+          </div>
+        </div>
+
+        <!-- Réseaux sociaux -->
+        <span class="social-title">Retrouvez-moi sur</span>
+
+        <div class="social-grid">
+          <a href="https://www.linkedin.com/in/enzo-grasset-51748a3ab/" target="_blank" class="social-btn">
+            <span>LinkedIn</span>
+            <span class="arr">↗</span>
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="contact-footer">
+      <span class="footer-logo">E.GRASSET</span>
+      <ul class="footer-links">
+        <li><a href="projets.html">Projets</a></li>
+        <li><a href="presentation.html">À propos de moi</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <span class="footer-copy">© 2026 — Tous droits réservés</span>
+    </footer>
+
+  </div>
+
+  <script>
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 60);
+    });
+  </script>
+
+</body>
+</html>
